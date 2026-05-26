@@ -1,0 +1,555 @@
+<!-- 
+=======================================================================
+* NexaWeb Premium Landing Page
+* Project: Alwan Restaurant - Indian Fine Dining & Family Dine-in
+* Location: Ajman, UAE
+* Created by: NexaWeb Web Design Agency
+=======================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Alwan Restaurant | Indian Fine Dining & Family Restaurant in Ajman</title>
+  <meta name="description" content="Experience authentic Indian fine dining in Ajman at Alwan Restaurant. Exquisite family dine-in atmosphere, premium weekend feasts, and royal recipes. Reserve your table today.">
+  <meta name="keywords" content="Alwan Restaurant, Alwan Ajman, Indian fine dining Ajman, family restaurant Ajman, Indian cuisine Ajman, weekend dining Ajman, book table Ajman">
+  
+  <!-- NexaWeb Creator Metadata Signature -->
+  <meta name="author" content="NexaWeb">
+  <meta name="designer" content="NexaWeb">
+  <meta name="generator" content="NexaWeb Premium Engine v1.2">
+  <meta name="nexaweb-signature" content="f823a8d9b1c73a628a8d9b1c73a628c8">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Premium Header & Navigation -->
+  <header class="header" id="mainHeader">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="#" class="logo" id="logoLink">
+          <span class="logo-main">ALWAN</span>
+          <span class="logo-sub">Fine Dining Indian</span>
+        </a>
+        
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" id="navAbout">Our Story</a></li>
+          <li><a href="#menu" id="navMenu">The Menu</a></li>
+          <li><a href="#reservation" id="navReserve">Weekend Booking</a></li>
+          <li><a href="#location" id="navLocation">Find Us</a></li>
+          <!-- Embedded CTA for mobile menu -->
+          <li class="mobile-cta-only" style="display: none; margin-top: 2rem;">
+            <a href="#reservation" class="btn btn-primary" id="mobileReserveBtn">Reserve a Table</a>
+          </li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="#reservation" class="btn btn-secondary" id="headerReserveBtn">Book A Table</a>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="heroSection" aria-label="Welcome">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tagline">Ajman's Royal Destination</span>
+        <h1><span>A Symphony of</span>Indian Fine Dining</h1>
+        <p>Indulge in a curated family dine-in experience where culinary heritage meets luxury modern presentation.</p>
+        <div class="hero-buttons">
+          <a href="#reservation" class="btn btn-primary" id="heroBookBtn">Book Weekend Table</a>
+          <a href="#menu" class="btn btn-secondary" id="heroMenuBtn">Explore Royal Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Family Dine-in Section -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal-section">
+          <h3>The Art of Hospitality</h3>
+          <h2>Crafting Memories for the Whole Family</h2>
+          <p>At Alwan Restaurant, fine dining is more than just exceptional plates—it is a celebration of family bonds and togetherness. Nestled in the heart of Ajman, our dining rooms are curated to provide a peaceful, premium sanctuary for family dine-in.</p>
+          <p>Our recipes have been passed down through generations, elevated with the finest ingredients and modern presentation styles. From royal hand-ground spices to slow charcoal dum cooking, every details honors our roots.</p>
+          
+          <div class="about-signature">
+            <div class="signature-img">Chef Vikram Rathore</div>
+            <div class="signature-meta">
+              <div class="signature-name">Vikram Rathore</div>
+              <div class="signature-title">Master Executive Chef</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-gallery reveal-section">
+          <div class="gallery-card">
+            <img src="assets/curry_mains.jpg" alt="Signature Curry Plates at Alwan Restaurant" loading="lazy">
+          </div>
+          <div class="gallery-badge">
+            <h4>100%</h4>
+            <p>Traditional spices & authentic methods</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section class="menu section-padding" id="menu">
+    <div class="container">
+      <div class="section-header reveal-section">
+        <h3>Our Culinary Creations</h3>
+        <h2 class="gold-gradient-text gold-underline">The Royal Feast Menu</h2>
+        <p>Browse through our selections of traditional Indian fine dining, specially categorized to suit every palate.</p>
+      </div>
+
+      <!-- Menu Navigation Tabs -->
+      <ul class="menu-tabs" id="menuTabs">
+        <li><button class="tab-btn active" data-category="all" id="tabAll">Show All</button></li>
+        <li><button class="tab-btn" data-category="starters" id="tabStarters">Starters</button></li>
+        <li><button class="tab-btn" data-category="mains" id="tabMains">Mains</button></li>
+        <li><button class="tab-btn" data-category="desserts" id="tabDesserts">Desserts</button></li>
+        <li><button class="tab-btn" data-category="drinks" id="tabDrinks">Mocktails & Chai</button></li>
+      </ul>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid reveal-section" id="menuGrid">
+        <!-- Starters -->
+        <div class="menu-item" data-category="starters">
+          <div class="menu-item-header">
+            <h4>Saffron Paneer Tikka</h4>
+            <span class="menu-item-price">AED 45</span>
+          </div>
+          <p class="menu-item-desc">Charred cottage cheese infused with royal saffron, yogurt marinade, and fresh mint dust.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="starters">
+          <div class="menu-item-header">
+            <h4>Truffle Malai Broccoli</h4>
+            <span class="menu-item-price">AED 50</span>
+          </div>
+          <p class="menu-item-desc">Crisp broccoli florets glazed with cream cheese, green cardamom, and a rich white truffle oil drizzle.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+              <span class="badge badge-special">Chef's Special</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="starters">
+          <div class="menu-item-img-wrapper">
+            <img src="assets/appetizer_samosa.jpg" alt="Gold Leaf Seekh Kebab" class="menu-item-img" loading="lazy">
+          </div>
+          <div class="menu-item-header">
+            <h4>Gold Leaf Seekh Kebab</h4>
+            <span class="menu-item-price">AED 65</span>
+          </div>
+          <p class="menu-item-desc">Minced lamb skewers infused with royal spices, glazed with real edible gold leaf. Served with mint chutney.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-spicy">Spicy (Medium)</span>
+              <span class="badge badge-special">Royal Signature</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item-header">
+            <h4>Awadhi Nalli Nihari</h4>
+            <span class="menu-item-price">AED 95</span>
+          </div>
+          <p class="menu-item-desc">Slow-cooked lamb shanks in a rich cardamom-scented broth, finished with saffron oil. Served with hot Roghni Naan.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-spicy">Spicy (Medium)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item-img-wrapper">
+            <img src="assets/curry_mains.jpg" alt="Alwan Butter Chicken" class="menu-item-img" loading="lazy">
+          </div>
+          <div class="menu-item-header">
+            <h4>Alwan Butter Chicken</h4>
+            <span class="menu-item-price">AED 75</span>
+          </div>
+          <p class="menu-item-desc">Tandoori chicken strips simmered in an opulent velvet tomato and cashew gravy, topped with micro-herbs.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-special">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item-header">
+            <h4>Royal Saffron Biryani</h4>
+            <span class="menu-item-price">AED 85</span>
+          </div>
+          <p class="menu-item-desc">Long-grain Basmati rice and tender lamb layered with saffron, rose water, and caramelised onions, cooked under steam.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-spicy">Spicy (Medium)</span>
+              <span class="badge badge-special">Royal Signature</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div class="menu-item-header">
+            <h4>Dal Bukhara</h4>
+            <span class="menu-item-price">AED 55</span>
+          </div>
+          <p class="menu-item-desc">Black lentils simmered overnight on charcoal fire, finished with home-churned butter and thick cream.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-item" data-category="desserts">
+          <div class="menu-item-img-wrapper">
+            <img src="assets/dessert_kulfi.jpg" alt="Saffron Pistachio Kulfi" class="menu-item-img" loading="lazy">
+          </div>
+          <div class="menu-item-header">
+            <h4>Saffron Pistachio Kulfi</h4>
+            <span class="menu-item-price">AED 35</span>
+          </div>
+          <p class="menu-item-desc">Traditional Indian ice cream infused with Kashmiri saffron, toasted pistachios, and organic rose water.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="desserts">
+          <div class="menu-item-header">
+            <h4>Rose Shahi Tukda</h4>
+            <span class="menu-item-price">AED 40</span>
+          </div>
+          <p class="menu-item-desc">Golden brioche soaked in saffron cardamom rabri, topped with edible silver leaf and crushed almonds.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+              <span class="badge badge-special">Signature</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-item" data-category="drinks">
+          <div class="menu-item-header">
+            <h4>Saffron Mango Lassi</h4>
+            <span class="menu-item-price">AED 25</span>
+          </div>
+          <p class="menu-item-desc">Chilled yogurt smoothie blended with fresh Alphonso mango pulp and saffron threads.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="drinks">
+          <div class="menu-item-header">
+            <h4>Cardamom Rose Elixir</h4>
+            <span class="menu-item-price">AED 28</span>
+          </div>
+          <p class="menu-item-desc">Refreshing mocktail infusion of rose water, fresh lime, mint leaves, and a dash of ground cardamom.</p>
+          <div class="menu-item-footer">
+            <div class="menu-badges">
+              <span class="badge badge-veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section (Weekend Priority) -->
+  <section class="reservation section-padding" id="reservation">
+    <div class="container">
+      <div class="reservation-grid">
+        
+        <div class="reservation-info reveal-section">
+          <h3>Table Reservations</h3>
+          <h2>Experience Alwan Dine-in</h2>
+          
+          <div class="weekend-notice">
+            <h5>Weekend Dining Notice</h5>
+            <p>Our weekend dinner slots (Friday - Sunday) are highly popular for family dine-in. We recommend reserving your table at least 24 hours in advance to guarantee your royal experience.</p>
+          </div>
+
+          <ul class="reservation-details">
+            <li>
+              <div class="details-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+              </div>
+              <div class="details-text">
+                <h6>Our Address</h6>
+                <p>Sheikh Khalifa Bin Zayed St, Al Bustan, Ajman, United Arab Emirates</p>
+              </div>
+            </li>
+            
+            <li>
+              <div class="details-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                </svg>
+              </div>
+              <div class="details-text">
+                <h6>Contact & Enquiries</h6>
+                <p>Phone: +971 6 740 0000 | Email: reservations@alwanrestaurant.ae</p>
+              </div>
+            </li>
+            
+            <li>
+              <div class="details-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <div class="details-text">
+                <h6>Operating Hours</h6>
+                <p>Mon - Thu: 12:00 PM - 11:30 PM<br>Fri - Sun: 12:00 PM - 12:30 AM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="booking-card reveal-section">
+          <!-- Reservation Form -->
+          <div id="bookingFormContainer">
+            <h3 class="form-title">Secure Your Table</h3>
+            <p class="form-subtitle">Royal Family Dining Booking</p>
+            
+            <form id="reservationForm" class="booking-form" novalidate>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="bookingName" class="form-label">Full Name *</label>
+                  <input type="text" id="bookingName" class="form-input" placeholder="e.g. Rahul Sharma" required>
+                  <span class="error-msg" id="errorName">Please enter your full name.</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="bookingPhone" class="form-label">Phone Number *</label>
+                  <input type="tel" id="bookingPhone" class="form-input" placeholder="e.g. +971 50 123 4567" required>
+                  <span class="error-msg" id="errorPhone">Please enter a valid UAE mobile number.</span>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="bookingGuests" class="form-label">Guests *</label>
+                  <div class="select-wrapper">
+                    <select id="bookingGuests" class="form-select" required>
+                      <option value="" disabled selected>Select Guest Count</option>
+                      <option value="1">1 Guest</option>
+                      <option value="2">2 Guests</option>
+                      <option value="3">3 Guests</option>
+                      <option value="4">4 Guests</option>
+                      <option value="5">5 Guests</option>
+                      <option value="6">6 Guests</option>
+                      <option value="7">7 Guests</option>
+                      <option value="8+">8+ Guests (Family Table)</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="errorGuests">Please select the number of guests.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookingDate" class="form-label">Date *</label>
+                  <input type="date" id="bookingDate" class="form-input" required>
+                  <span class="error-msg" id="errorDate">Please choose a valid booking date.</span>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="bookingTime" class="form-label">Time Slot *</label>
+                  <div class="select-wrapper">
+                    <select id="bookingTime" class="form-select" required>
+                      <option value="" disabled selected>Select Time Slot</option>
+                      <option value="12:00 PM">12:00 PM (Lunch)</option>
+                      <option value="1:00 PM">1:00 PM</option>
+                      <option value="2:00 PM">2:00 PM</option>
+                      <option value="6:00 PM">6:00 PM (Dinner)</option>
+                      <option value="7:00 PM">7:00 PM</option>
+                      <option value="8:00 PM">8:00 PM</option>
+                      <option value="9:00 PM">9:00 PM</option>
+                      <option value="10:00 PM">10:00 PM</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="errorTime">Please select a dining time.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookingSeating" class="form-label">Seating Preference</label>
+                  <div class="select-wrapper">
+                    <select id="bookingSeating" class="form-select">
+                      <option value="no-preference">No Preference</option>
+                      <option value="family-section">Family Dining Area (Quiet)</option>
+                      <option value="main-hall">Main Royal Hall</option>
+                      <option value="window-view">Window View</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingRequests" class="form-label">Special Requests (Optional)</label>
+                <textarea id="bookingRequests" class="form-textarea" placeholder="e.g. High chair for baby, celebrating anniversary, food allergy details..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;" id="submitBookingBtn">Book Royal Table</button>
+            </form>
+          </div>
+
+          <!-- Successful Booking Ticket -->
+          <div id="bookingSuccessContainer" class="ticket-receipt">
+            <div class="ticket-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="ticket-header">Reservation Confirmed</h3>
+            <p class="ticket-desc">A premium family dining table has been reserved for you. Please show this ticket upon arrival.</p>
+            
+            <div class="ticket-details-box">
+              <div class="ticket-row">
+                <span class="ticket-label">Reservation ID</span>
+                <span class="ticket-value" id="ticketId">ALW-90812</span>
+              </div>
+              <div class="ticket-row">
+                <span class="ticket-label">Name</span>
+                <span class="ticket-value" id="ticketName">-</span>
+              </div>
+              <div class="ticket-row">
+                <span class="ticket-label">Date & Time</span>
+                <span class="ticket-value" id="ticketDateTime">-</span>
+              </div>
+              <div class="ticket-row">
+                <span class="ticket-label">Guests & Seating</span>
+                <span class="ticket-value" id="ticketGuests">-</span>
+              </div>
+              <div class="ticket-row">
+                <span class="ticket-label">Contact No.</span>
+                <span class="ticket-value" id="ticketPhone">-</span>
+              </div>
+            </div>
+            
+            <button class="btn btn-secondary" id="resetBookingBtn">Book Another Table</button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Map Details Section -->
+  <section class="section-padding" id="location" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-gold);">
+    <div class="container">
+      <div class="section-header reveal-section">
+        <h3>Visit Alwan Ajman</h3>
+        <h2>Our Location</h2>
+        <p>Located on Sheikh Khalifa Bin Zayed St, Al Bustan, Ajman. Perfect for family dine-in or weekend celebrations.</p>
+      </div>
+
+      <div class="map-container reveal-section" id="mapLocationBox">
+        <div class="map-placeholder">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L16 4m0 13V4m0 0L9 7"></path>
+          </svg>
+          <h6>Click to Open in Google Maps</h6>
+          <p>Sheikh Khalifa Bin Zayed St, Al Bustan, Ajman, UAE</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a href="#" class="logo" style="margin-bottom: 1.5rem;">
+            <span class="logo-main">ALWAN</span>
+            <span class="logo-sub">Fine Dining Indian</span>
+          </a>
+          <p>Experiencing authentic Indian fine dining in Ajman. We present royal family dine-in and premium catering services.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#about" id="footerAboutLink">Our Story</a></li>
+            <li><a href="#menu" id="footerMenuLink">The Menu</a></li>
+            <li><a href="#reservation" id="footerReserveLink">Weekend Bookings</a></li>
+            <li><a href="#location" id="footerLocationLink">Our Location</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Menu Highlights</h5>
+          <ul class="footer-links">
+            <li><a href="#menu" id="footerHighlight1">Awadhi Nalli Nihari</a></li>
+            <li><a href="#menu" id="footerHighlight2">Gold Leaf Seekh Kebab</a></li>
+            <li><a href="#menu" id="footerHighlight3">Saffron Paneer Tikka</a></li>
+            <li><a href="#menu" id="footerHighlight4">Rose Shahi Tukda</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Dine-in Hours</h5>
+          <div class="footer-hours">
+            <p>Monday - Thursday <span>12:00 PM - 11:30 PM</span></p>
+            <p>Friday - Sunday <span>12:00 PM - 12:30 AM</span></p>
+            <p style="color: var(--accent-amber); font-weight: 500;">Weekend Feasts <span>All Weekend</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">
+          &copy; 2026 Alwan Restaurant. All Rights Reserved. Ajman, UAE.
+        </div>
+        <div class="nexaweb-signature">
+          Crafted with excellence by <a href="https://nexaweb.ae" target="_blank" rel="noopener noreferrer" id="nexawebBrandingLink">NexaWeb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
